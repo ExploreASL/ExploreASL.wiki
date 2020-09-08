@@ -9,3 +9,4 @@
 * [Branch Naming Conventions](https://github.com/ExploreASL/ExploreASL/wiki/Branch-Naming-Conventions)
 * [Working with Branches](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches)
 * [Drafting a new Release](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release)
+* [Useful Commands and Tips](https://github.com/ExploreASL/ExploreASL/wiki/Useful-Commands-and-Tips)
