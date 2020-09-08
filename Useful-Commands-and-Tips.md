@@ -21,7 +21,7 @@
 * `git log` gives a complete log of the staged local commits
 * `git status` gives a status of local unstaged & staged changes
 * `git clean -fx` removes unstaged and ignored files, that are not in the remote
-* We can consider using git log with ‘_pretty-format_’ for creating a release log
+* We can consider using `git log` with ‘_pretty-format_’ for creating a release log
 * We use tabs as indentation, each tab having 4 spaces. GitHub’s website by default displays a tab as 8 spaces. This is fixed for our repository by adding the file **.editorconfig** to the root folder, with the following contents:
 
    `Root = true`
