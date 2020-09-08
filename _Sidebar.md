@@ -1,6 +1,6 @@
 **ExploreASL**
 
-* ...
+* [General Information](https://github.com/ExploreASL/ExploreASL/wiki)
 
 **Git Workflow Guide**
 
