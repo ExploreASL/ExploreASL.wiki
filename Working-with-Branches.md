@@ -75,6 +75,104 @@ Several steps are presented here:
 
 ## 3. Final testing of a branch
 
+1. If you’re ready to test your work, first check again that you’re tracking all (relevant) remote branches (see steps 1.6-1.7)
+
+2. Merge your work locally to **develop** (Don’t push yet! Otherwise you cannot ask someone to review your changes)
+
+   `git checkout develop`
+
+   `git pull`
+
+   `git merge --no-ff <branchname>`
+
+3. Test your work by running the TestDataSet (testing with 1 full pipeline run should be fine, more extensive testing will be done in the release branch)
+
+4. Reset your local develop branch from origin thus reverting the merge from step 2, then you can issue a pull request for your feature branch
+
+   `git fetch --all`
+
+   `git reset --hard origin/develop`
+
+   Note that you might need to be in the root folder of the repository for this (avoiding path errors).
+
+## 4. Creating a pull request for merging back
+
+1. Go to GitHub. Create a pull request to merge your new completed feature branch into develop.
+
+2. Click on the create pull request.
+
+3. Link the issue created at step 1 - this is done by writing the following to the comment field:
+
+   `closes #<issue>`
+
+   And push create pull request again.
+
+4. Assign one of the moderators (Henk or Jan) to review it in the menu on the right.
+
+5. Wait till the moderators approve and merge the branches.
+
+6. Go to the develop branch, load everything.
+
+   `git branch develop`
+
+   `git fetch --all`
+
+   `git merge`
+
+7. Delete your old local branch
+
+   `git branch -d <branchname>` (you might need to replace -d by -D when your local branch is not in sync with the remote)
+
+8. Prune branches
+
+   `git fetch -p`
+
+9. Use the option: Rebase
+
+10. Delete the old branch online, and locally as well:
+
+   `git branch -d <branchname>`
+
+## 5. Merging branches
+
+Once you approve and test the branch after a pull request, you can merge the branches
+Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
+
+1. Update both branches locally (`git fetch --all`; `git checkout <branches>`; `git pull`)
+
+2. `git checkout <featurebranch>`
+
+3. When automatically wanting to close a PR, make sure that it is linked to this branch in the website GUI.
+
+4. Decide whether you do a rebase & merge, or squash & merge:
+
+   * For **feature** branches into **develop**, choose rebase and merge.
+   * For **hotfix** and release branches merged to **master**, choose squash and merge.
+   * All edits in **hotfixes** and **releases** need to be merged also into **develop** (preferably not squashed).
+
+5. For rebase, first in the <featurebranch> do a rebase:
+
+   `git rebase -S develop <featurebranch>`
+
+   Then push this to the remote (not necessary but helps in case of conflicts):
+
+   `git push origin <featurebranch>` (you may need to use `-f`)
+
+6. Then merge the `<featurebranch>` into develop. Use: 
+
+   `git checkout develop`
+
+   `git merge -S --no-ff <featurebranch> -m ‘Closes #<issue>’`
+
+7. In case of any conflicts, either fix the merge manually, e.g. in an editor or doing the diff side-by-side in Matlab. In the VIM editor for the merge contents, add the feature description.
+Also set the conflicts as resolved (easy in Matlab or Git GUI, otherwise see [how-to-resolve-merge-conflicts-in-git](https://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git)).
+
+8. Update the remote: `git push origin <developbranch>`
+
+9. In the GUI (remote), delete the merged feature branch
+
+10. Locally, also delete the merged feature branch: `git branch -D <featurebranch>`
+
 
 
 
