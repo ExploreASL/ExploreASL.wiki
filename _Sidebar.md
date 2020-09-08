@@ -12,7 +12,7 @@
 * [Useful Commands and Tips](https://github.com/ExploreASL/ExploreASL/wiki/Useful-Commands-and-Tips)
 * [Git signing Key Walkthrough](https://github.com/ExploreASL/ExploreASL/wiki/Git-signing-Key-Walkthrough)
 * [Sign existing Commits](https://github.com/ExploreASL/ExploreASL/wiki/To-sign-existing-Commits)
-* [Fix a corrupted wrongly based Branch](https://github.com/ExploreASL/ExploreASL/wiki/To-fix-a-corrupted-wrongly-based-Branch)
+* [Fix a corrupted or wrongly based Branch](https://github.com/ExploreASL/ExploreASL/wiki/To-fix-a-corrupted-or-wrongly-based-Branch)
 
 
 
