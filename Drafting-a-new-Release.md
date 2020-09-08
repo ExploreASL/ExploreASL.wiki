@@ -1,22 +1,43 @@
-Checkout the development branch into a release branch:
-git checkout develop
-git branch <releasebranch> (e.g. release-1.2.0)
-git push origin <releasebranch>
-Test this new release for MacOS, Linux, Windows, and test compilation/deployed.
-Fix any issues
-Rename version number file:
-git mv VERSION_1.2.0 VERSION_1.3.0
-Edit CHANGES.md and README.md if relevant.
-Squash merge into master (preferably with CLI, alternatively with GUI (HERE), but this may lack signing). We do this by a merge squash, which needs a separate commit.
-git checkout master
-git merge -S --squash <releasebranch>
-git commit -S -m ‘v<versionnumber>’
-git push
-Create the release in GitHub @ https://github.com/ExploreASL/ExploreASL/releases
-By clicking releases-> Draft a new release
-Tag version should be e.g. v1.3.0
-Release title should be e.g. ExploreASL v1.3.0
-Then under the description, we copy paste the part of this release from CHANGES.md
-Publish release, and this release will be automatically cloned to Zenodo:
-https://zenodo.org/account/settings/github/repository/ExploreASL/ExploreASL
-Rebase & merge any changes to the release into the develop branch
+1. Checkout the development branch into a release branch:
+
+   `git checkout develop`
+
+   `git branch <releasebranch>` (e.g. **release-1.2.0**)
+
+   `git push origin <releasebranch>`
+
+2. Test this new release for MacOS, Linux, Windows, and test compilation/deployed.
+
+3. Fix any issues.
+
+4. Rename version number file:
+
+   `git mv VERSION_1.2.0 VERSION_1.3.0`
+
+5. Edit **CHANGES.md** and **README.md** if relevant.
+
+6. Squash merge into master (preferably with CLI, alternatively with GUI ([squash-commits-into-one](https://www.internalpointers.com/post/squash-commits-into-one-git)), but this may lack signing). 
+
+   We do this by a merge squash, which needs a separate commit.
+
+   `git checkout master`
+
+   `git merge -S --squash <releasebranch>`
+
+   `git commit -S -m ‘v<versionnumber>’`
+
+   `git push`
+
+7. Create the release in GitHub @[Releases](https://github.com/ExploreASL/ExploreASL/releases)
+
+   By clicking releases-> Draft a new release.
+
+   Tag version should be e.g. v**1.3.0**
+
+   Release title should be e.g. ExploreASL v**1.3.0**
+
+   Then under the description, we copy paste the part of this release from **CHANGES.md**
+
+   Publish release, and this release will be automatically cloned to Zenodo: [Zenodo](https://zenodo.org/account/settings/github/repository/ExploreASL/ExploreASL)
+
+8. Rebase & merge any changes to the **release** into the **develop** branch.
