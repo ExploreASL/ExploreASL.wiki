@@ -1,4 +1,4 @@
-To fix a corrupted/wrongly based branch by cherry-picking
+### To fix a corrupted/wrongly based branch by cherry-picking
 
 Note that if the branch to be fixed is associated with a PR, the PR needs to be closed and recreated after these steps.
 
@@ -12,7 +12,9 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 
 4. Rename the branch into temporary branch: 
 
-   `git checkout <branchname>;git branch -m TempBranch`
+   `git checkout <branchname>;`
+
+   `git branch -m TempBranch`
 
 5. Note the commit-IDs you want to pick/keep (in the GUI or by `git log --pretty=format:"%h - %an, %ar : %s"`)
 
@@ -44,4 +46,4 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 
 11. Delete the temporary branch: `git branch -D TempBranch`
 
-12. Recreate a PR (if desired)
+12. Recreate a PR (if desired).
