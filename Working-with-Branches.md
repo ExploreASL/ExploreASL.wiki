@@ -63,9 +63,12 @@ Several steps are presented here:
 
 6. Commit your work
 
+   You can add a commit title and detailed message using `-m 'title' -m 'message'`. The command should have the following structure:
+
    ```git commit -S -m ‘#<issue> <brief & concise commit message>’``` (note that you want to sign your work by the option ```-S```)
 
    Also note that there needs to be a space ‘ ‘ between the issue and the commit message, for GitHub to link this commit to an issue.
+
 
 7. Push your work to keep the remote and local repositories in sync, so others can see what you are working on.
 
@@ -110,28 +113,6 @@ Several steps are presented here:
 4. Assign one of the moderators (Henk or Jan) to review it in the menu on the right.
 
 5. Wait till the moderators approve and merge the branches.
-
-6. Go to the develop branch, load everything.
-
-   `git branch develop`
-
-   `git fetch --all`
-
-   `git merge`
-
-7. Delete your old local branch
-
-   `git branch -d <branchname>` (you might need to replace -d by -D when your local branch is not in sync with the remote)
-
-8. Prune branches
-
-   `git fetch -p`
-
-9. Use the option: Rebase
-
-10. Delete the old branch online, and locally as well:
-
-   `git branch -d <branchname>`
 
 ## 5. Merging branches
 
