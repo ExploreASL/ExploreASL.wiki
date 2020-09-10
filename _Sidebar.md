@@ -14,6 +14,10 @@
 * [Sign existing Commits](https://github.com/ExploreASL/ExploreASL/wiki/To-sign-existing-Commits)
 * [Fix a corrupted or wrongly based Branch](https://github.com/ExploreASL/ExploreASL/wiki/To-fix-a-corrupted-or-wrongly-based-Branch)
 
+**Test Strategy**
+
+https://github.com/ExploreASL/ExploreASL/wiki/Test-Strategy
+
 
 
 
