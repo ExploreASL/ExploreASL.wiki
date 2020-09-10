@@ -4,7 +4,7 @@
 
 **Git Workflow Guide**
 
-* [Introduction](https://github.com/ExploreASL/ExploreASL/wiki/Introduction)
+* [Introduction](https://github.com/ExploreASL/ExploreASL/wiki/Git-Workflow)
 * [GitHub Basics](https://github.com/ExploreASL/ExploreASL/wiki/GitHub-Basics)
 * [Branch Naming Conventions](https://github.com/ExploreASL/ExploreASL/wiki/Branch-Naming-Conventions)
 * [Working with Branches](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches)
