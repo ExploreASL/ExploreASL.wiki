@@ -16,7 +16,7 @@
 
 **Test Strategy**
 
-https://github.com/ExploreASL/ExploreASL/wiki/Test-Strategy
+* [General Strategy](https://github.com/ExploreASL/ExploreASL/wiki/Test-Strategy)
 
 
 
