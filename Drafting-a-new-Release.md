@@ -41,3 +41,9 @@
    Publish release, and this release will be automatically cloned to Zenodo: [Zenodo](https://zenodo.org/account/settings/github/repository/ExploreASL/ExploreASL)
 
 8. Rebase & merge any changes to the **release** into the **develop** branch.
+If this can be merged automatically, you do:
+
+   `git rebase -S <releasebranch>`
+   `git checkout develop`
+   `git merge -S —no-ff <releasebranch> -m ‘Merge release-#1.2.1 to develop’`
+   `git push origin <develop>`
