@@ -144,7 +144,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
    `git checkout develop`
 
-   `git merge -S --no-ff <featurebranch> -m ‘Closes #<issue>’`
+   `git merge -S --no-ff <featurebranch> -m 'Closes #<issue>'`
 
 7. In case of any conflicts:
 
