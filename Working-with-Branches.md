@@ -6,6 +6,7 @@ Several steps are presented here:
 3. Final testing of a branch
 4. Creating a pull request for merging back
 5. Merging branches
+6. Cherry-picking from a branch
 
 ## 1. Creating a new branch
 
@@ -131,7 +132,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
    * For **hotfix** and release branches merged to **main**, choose squash and merge. See details [here](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release).
    * All edits in **hotfixes** and **releases** need to be merged also into **develop** (preferably not squashed). See details [here](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release).
 
-5. For rebase, first in the <featurebranch> do a rebase:
+5. For rebase, first in the <featurebranch> do a rebase (if a rebase is not possible, we need to fix by cherry-picking):
 
    `git rebase -S develop <featurebranch>`
 
@@ -177,7 +178,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
 10. Locally, also delete the merged feature branch: `git branch -D <featurebranch>`
 
-
+## 6. Cherry-picking from a branch
 
 
 
