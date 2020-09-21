@@ -1,6 +1,6 @@
 Here, we describe details and naming conventions to the workflow that was briefly described in the previous section.
 
-## origin/master
+## origin/main
 
 This branch only contains merge commits that get tagged as stable releases, which follow the semantic versioning, e.g. v**2.5.8** 
 
@@ -14,19 +14,19 @@ Note that the commits in both hotfix and release branches always need to be merg
 
 This branch is used for continuous development and integration. Contains the latest work, it should work without major bugs, but does not have to be stable or extensively tested.
 
-Receives merges/pull requests from ```feature-#<issue><name>``` & origin/master (should not be a squash-merge, to keep the feature commit history intact).
+Receives merges/pull requests from ```feature-#<issue><name>``` & origin/main (should not be a squash-merge, to keep the feature commit history intact).
 
 ## origin/release
 
 This branch is used for testing releases when they are through development, allowing to continue developing while a release is being fully tested in all possible deployment ways/environments/data.
 
-It is branched from origin/develop and receives merges/pull requests from origin/master. 
+It is branched from origin/develop and receives merges/pull requests from origin/main. 
 
 The release branch is only used for bugfixing and never for new features. The commits to the release branch can be continuously merged also back to the development branch. The release branch should not be further branched.
 
 ## origin/hotfix-#<issue><name>
 
-This branch contains something that needs quick fixing inside the master, eventually causing the release version to increase in the minorest version indicator. Needs to be fully tested, same as the release branch. Should not be further branched.
+This branch contains something that needs quick fixing inside the main, eventually causing the release version to increase in the minorest version indicator. Needs to be fully tested, same as the release branch. Should not be further branched.
 
 ## origin/feature-#<issue>_<name>
 
