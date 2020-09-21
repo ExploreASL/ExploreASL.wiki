@@ -51,7 +51,7 @@ If this can be merged automatically, you do:
 
    `git push origin <develop>`
 
-9. In case you cannot do a rebase, you have to do cherry-picking, which is explained [here](https://github.com/ExploreASL/ExploreASL/wiki/To-fix-a-corrupted-or-wrongly-based-Branch)
+9. In case you cannot do a rebase, you have to do cherry-picking, which is explained [here](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases)
 
 
 

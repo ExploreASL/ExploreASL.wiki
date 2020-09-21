@@ -179,4 +179,4 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 10. Locally, also delete the merged feature branch: `git branch -D <featurebranch>`
 
 ## 6. Cherry-picking from a branch
-Cherry-picking can be used to move single or multiple commits from across branches, without merging the full history. The necessity for this can be tested by being unable to do a rebase. The steps of cherry-picking are the same as what is explained [here](https://github.com/ExploreASL/ExploreASL/wiki/To-fix-a-corrupted-or-wrongly-based-Branch) to fix a wrongly-based branch.
+Cherry-picking can be used to move single or multiple commits from across branches, without merging the full history. The necessity for this can be tested by being unable to do a rebase. The steps of cherry-picking are the same as what is explained [here](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases) to fix a wrongly-based branch.
