@@ -145,8 +145,31 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
    `git merge -S --no-ff <featurebranch> -m ‘Closes #<issue>’`
 
-7. In case of any conflicts, either fix the merge manually, e.g. in an editor or doing the diff side-by-side in Matlab. In the VIM editor for the merge contents, add the feature description.
-Also set the conflicts as resolved (easy in Matlab or Git GUI, otherwise see [how-to-resolve-merge-conflicts-in-git](https://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git)).
+7. In case of any conflicts:
+
+   Use the following command to get a list of merged (changes to be committed) and unmerged files:
+
+   `git status`
+
+   There are two types of conflicts. Either files were created/deleted by certain branches only. Use the commands
+
+   `git rm filename`
+   `git add filename`
+   
+   To resolve which files to keep. In case of conflicts within the files (both modified), you need to open the file in an editor. The old and new versions are lines enclosed by the following conflict markers
+   _<<<<<<< HEAD_
+   _code in the develop branch_
+   _=======_
+   _code in the feature branch_
+   _>>>>>>> feature
+
+   Proceed to choose the correct version and delete the incorrect version and all the conflict markers and resolve the conflicts for the files:
+
+   `git add filename`
+
+   Finally, once done with all the conflicts, commit and push the changes.
+
+   `git commit -S -m '#112 Resolved merge conflict by incorporating both suggestions.'`
 
 8. Update the remote: `git push origin <developbranch>`
 
