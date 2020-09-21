@@ -16,11 +16,11 @@
 
 5. Edit **CHANGES.md** and **README.md** if relevant.
 
-6. Squash merge into master (preferably with CLI, alternatively with GUI ([squash-commits-into-one](https://www.internalpointers.com/post/squash-commits-into-one-git)), but this may lack signing). 
+6. Squash merge into main (preferably with CLI, alternatively with GUI ([squash-commits-into-one](https://www.internalpointers.com/post/squash-commits-into-one-git)), but this may lack signing). 
 
    We do this by a merge squash, which needs a separate commit.
 
-   `git checkout master`
+   `git checkout main`
 
    `git merge -S --squash <releasebranch>`
 
