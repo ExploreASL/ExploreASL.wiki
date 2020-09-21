@@ -128,7 +128,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 4. Decide whether you do a rebase & merge, or squash & merge:
 
    * For **feature** branches into **develop**, choose rebase and merge.
-   * For **hotfix** and release branches merged to **master**, choose squash and merge.
+   * For **hotfix** and release branches merged to **main**, choose squash and merge.
    * All edits in **hotfixes** and **releases** need to be merged also into **develop** (preferably not squashed).
 
 5. For rebase, first in the <featurebranch> do a rebase:
