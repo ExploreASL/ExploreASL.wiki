@@ -168,9 +168,14 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
    `git add filename`
 
-   Finally, once done with all the conflicts, commit and push the changes.
+   Finally, once done with all the conflicts, then either
+   1. You're fixing conflicts during merging, then commit and push the changes.
 
    `git commit -S -m '#112 Resolved merge conflict by incorporating both suggestions.'`
+
+   2. Or you are fixing conflicts during rebasing, then simply fix and add the conflicting files and continue the rebase
+
+   `git rebase --continue`
 
 8. Update the remote: `git push origin <developbranch>`
 
