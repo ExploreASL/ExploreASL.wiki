@@ -46,4 +46,4 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 
 11. Delete the temporary branch: `git branch -D TempBranch`
 
-12. Recreate a PR (if desired).
+12. Recreate or reopen the PR that was closed in .6. (if desired/applicable).
