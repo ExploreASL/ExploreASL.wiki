@@ -43,13 +43,17 @@
 8. Rebase & merge any changes to the **release** into the **develop** branch.
 If this can be merged automatically, you do:
 
-   `git rebase -S <releasebranch>`
+   `git checkout <releasebranch>`
+
+   `git rebase -S develop`
 
    `git checkout develop`
 
    `git merge -S --no-ff <releasebranch> -m 'Merge release-#1.2.1 to develop'`
 
    `git push origin <develop>`
+
+Delete the <releasebranch> both in the GUI and locally: `git branch -D <releasebranch>`
 
 9. In case you cannot do a rebase, you have to do cherry-picking, which is explained [here](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases)
 
