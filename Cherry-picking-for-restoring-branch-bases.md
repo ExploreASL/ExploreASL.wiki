@@ -8,9 +8,9 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 
 3. Rebase the branch from base branch: `git rebase -S <basebranch> <branchname>`
 
-   This step is not required, but can make any merging later easier. If there are too many conflicts, this step can be omitted.
+   This step is not required but can move all commits that need cherry-picking as the most recent commits.
 
-4. Rename the branch into temporary branch: 
+4. Rename the branch into a temporary branch: 
 
    `git checkout <branchname>;`
 
@@ -20,7 +20,7 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 
 6. Delete the branch remotely (you may need to close a PR).
 
-7. Checkout <basebranch> & create new branch with desired name (can be the same as the old branchname):
+7. Checkout <basebranch> & create a new branch with the desired name (can be the same as the old branchname):
 
    `git checkout <basebranch>;` 
 
@@ -39,6 +39,14 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
    Then the commits that are included are those from (and including) the first `<commitID>`, until (and including) the second `<commitID>`. You can find these commitIDs by the log:
 
    `git log --pretty=format:"%h - %an, %ar : %s"` (remember the VIM exit command `<ESC> :wq`)
+* You can also keep this log open while doing the cherry-picking in another terminal screen.
+
+* If you need to fix any conflicts, you need to add text, but if you add an enter/whitespace, this will
+remove the original commit title to the description. So instead, simply add the word `Cherry-picked` in front, e.g.:
+  * original commit: `#20 Switched order quantification & masking`
+  * cherry-picked/conflict-fixed commit: `Cherry-picked #20 Switched order quantification & masking`
+
+* In the VIM conflict fixing window: use i to insert text, :wq to exit and save, or google VIM cheatsheet)
 
 9. Do any edits you want.
 
