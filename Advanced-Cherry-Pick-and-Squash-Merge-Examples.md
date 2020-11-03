@@ -34,7 +34,7 @@ We used the **All-Contributors Bot** which generated pull-request directly to th
 3. Create a temporary copy of the master branch using ```git branch master_tmp```
 4. Check your branches (```git branch```)
 5. Go to the temporary master branch ```git checkout master_tmp```
-6. Check the git log using ```git log``` and copy the commit ID you want to reset to (the last commit before the unwanted commits).
+6. Check the ```git log``` and copy the commit ID you want to reset to (the last commit before the unwanted commits).
 7. Go back to the master branch ```git checkout master```
 8. Reset the master branch to the commit ID of your choice ```git reset --hard insert_the_really_long_commit_id```
 9. You can check the ```git log``` again to see if everything worked correctly.
