@@ -36,6 +36,10 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 
    `git cherry-pick -S <commitID>^..<commitID>`
 
+   You can force the change of the commit message by using the option `-e`
+
+   `git cherry-pick -e -S <commitID>` 
+
    Then the commits that are included are those from (and including) the first `<commitID>`, until (and including) the second `<commitID>`. You can find these commitIDs by the log:
 
    `git log --pretty=format:"%h - %an, %ar : %s"` (remember the VIM exit command `<ESC> :wq`)
