@@ -59,3 +59,5 @@ remove the original commit title to the description. So instead, simply add the 
 11. Delete the temporary branch: `git branch -D TempBranch`
 
 12. Recreate or reopen the PR that was closed in .6. (if desired/applicable).
+
+For advanced examples just click this [link](https://github.com/ExploreASL/ExploreASL/wiki/Advanced-Cherry-Pick-and-Squash-Merge-Examples).
