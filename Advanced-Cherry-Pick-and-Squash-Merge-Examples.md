@@ -25,6 +25,12 @@ Let's assume you mistakenly committed directly to the master branch. You haven't
 18. Reset the master branch to previous commit ```git reset --hard HEAD~1```
 19. Now force push everything back ```git push -f```
 
+#### Example 2: Squash merge multiple commits back to master which were accidentally pushed to master
 
+We used the **All-Contributors Bot** which generated pull-request directly to the master branch. After merging we wanted to squash merge and sign those commits. This is how we did it.
+
+1. Go to the master branch ```git checkout master```
+2. Check that everything's up-to-date (```git pull``` & ```git fetch --all```)
+3. 
 
 
