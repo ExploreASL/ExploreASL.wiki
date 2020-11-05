@@ -1,6 +1,10 @@
 ### Sign existing commits:
 
+Check out the corresponding branch. Be aware that filter-branch is a powerful tool, which can mess up a lot of things.
+
    `git checkout <branchname>;`
+
+To sign off all commits since a specific one, type in the line below. Insert the corresponding commitID for `<commitID>`.
 
    `git filter-branch -f --commit-filter 'git commit-tree -S "$@";' <commitID>^..HEAD;`
 
