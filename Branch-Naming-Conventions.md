@@ -1,5 +1,7 @@
 Here, we describe details and naming conventions to the workflow that was briefly described in the previous section.
 
+#### Reminder November 2020: GitHub will change the default name of the *master* branch to *main* starting next year. We started modifying the wiki accordingly, but right now you still have to use *master*.
+
 ## origin/main
 
 This branch only contains merge commits that get tagged as stable releases, which follow the semantic versioning, e.g. v**2.5.8** 
