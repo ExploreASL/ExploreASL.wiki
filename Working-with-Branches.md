@@ -164,6 +164,8 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
    _code in the feature branch_
    _>>>>>>> feature
 
+   In the case you want to select all HEAD/non-head for a single function, you can run `git checkout --ours /path/to/file` or `git checkout --theirs /path/to/file`. In a rebase "ours" and "theirs" is a bit confusing: ours is the temporary branch created during the rebase & contains all shown as HEAD, theirs is the alternative.
+
    Proceed to choose the correct version and delete the incorrect version and all the conflict markers and resolve the conflicts for the files:
 
    `git add filename`
