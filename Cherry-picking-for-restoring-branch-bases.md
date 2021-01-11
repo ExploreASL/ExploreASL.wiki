@@ -52,7 +52,7 @@ remove the original commit title to the description. So instead, simply add the 
 
 * In the VIM conflict fixing window: use i to insert text, :wq to exit and save, or google VIM cheatsheet)
 
-9. Do any edits you want.
+9. Do any edits you want. See [HERE](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#5-merging-branches) for tips for resolving conflicts. 
 
 10. Push this to the remote: `git push origin <branchname>`
 
