@@ -128,7 +128,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
 4. Decide whether you do a rebase & merge, or squash & merge:
 
-   * For **feature** branches into **develop**, choose rebase and merge.
+   * For **feature** branches into **develop**, choose rebase and merge. If there are commits within the feature branch that do not follow the xASL notation (`#<issue> commit message`), you have to choose squash-merge.
    * For **hotfix** and release branches merged to **main**, choose squash and merge. See details [here](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release).
    * All edits in **hotfixes** and **releases** need to be merged also into **develop** (preferably not squashed). See details [here](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release).
 
