@@ -148,7 +148,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
 7. In case of any conflicts you can checkout the detailed guide on how to [resolve merge conflicts](https://github.com/ExploreASL/ExploreASL/wiki/Resolve-Merge-Conflicts).
 
-8. Update the remote: `git push origin <developbranch>`
+8. Update the remote: `git push origin develop`
 
 9. In the GUI (remote), delete the merged feature branch
 
