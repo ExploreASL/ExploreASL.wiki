@@ -22,7 +22,7 @@
 
    `git checkout main`
 
-   `git merge -S --squash <releasebranch>`
+   `git merge -S <releasebranch>`
 
    `git commit -S -m ‘v<versionnumber>’`
 
@@ -49,7 +49,7 @@ If this can be merged automatically, you do:
 
    `git checkout develop`
 
-   `git merge -S --no-ff <releasebranch> -m 'Merge release-#1.2.1 to develop'`
+   `git merge -S <releasebranch> -m 'Merge release-#1.2.1 to develop'`
 
    `git push origin <develop>`
 
