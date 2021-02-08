@@ -87,7 +87,7 @@ Several steps are presented here:
 
    `git pull`
 
-   `git merge --no-ff <branchname>`
+   `git merge <branchname>`
 
 3. Test your work by running the TestDataSet (testing with 1 full pipeline run should be fine, more extensive testing will be done in the release branch)
 
@@ -144,7 +144,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
    `git checkout develop`
 
-   `git merge -S --no-ff <featurebranch> -m 'Closes #<issue>'`
+   `git merge -S <featurebranch> -m 'Closes #<issue>'`
 
 7. In case of any conflicts you can checkout the detailed guide on how to [resolve merge conflicts](https://github.com/ExploreASL/ExploreASL/wiki/Resolve-Merge-Conflicts).
 
