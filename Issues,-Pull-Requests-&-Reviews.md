@@ -1,3 +1,5 @@
+Note: These are some first ideas on how we could improve our current development workflow. The following text was not discussed in the full group, yet.
+
 ## Issues
 
 If you open a new issue for a **feature (request)** or **bug fix**, it always makes sense to think about the corresponding requirements and how to formulate them in a [document](https://en.wikipedia.org/wiki/User_requirements_document). If you want **person A** to fix `issue #001`, write down what `code X` does now and what it should do afterwards. If possible, write down how to test if the new **feature** or **bug fix** produces the desired results and/or which data can be used to test this.
