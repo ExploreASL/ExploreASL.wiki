@@ -11,6 +11,9 @@ Export public key
 4. Step: Automate that this key is loaded in Git and Linux (then restart terminal):
 [telling-git-about-your-signing-key](https://help.github.com/en/enterprise/2.13/user/articles/telling-git-about-your-signing-key)
 
+   Obtain the key ID:
+   `gpg --list-secret-keys --keyid-format LONG`
+
    Note that you may need to add to your `~/.bashrc` something like this:
 
    `git config --global user.signingkey 62CB89B48D645B0F` (replace by your own key)
