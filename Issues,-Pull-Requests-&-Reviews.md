@@ -30,5 +30,5 @@ If another person requested a feature and you implemented it, you could show tha
 
 ## Reviews
 
-Reviewers should run the described tests (if possible). If there are no tests, reviewers can decline to review the implemented **feature** or **bug fix**. We recommend to write down a comment and to give the issue back to the person who opened the pull request. Reviewers should **not** add additional feature requests to an existing issue. If additional feature requests are given, reviewers should (at least) formulate how to test and provide test data (if possible).
+Reviewers should run the described tests (if possible). If there are no tests, reviewers can decline to review the implemented **feature** or **bug fix**. We recommend to write down a comment and to give the issue back to the person who opened the pull request. Reviewers should **not** add additional feature requests to an existing issue. If additional feature requests are given, reviewers should (at least) formulate how to test and provide test data (if possible). If all requirements are fulfilled and only code **style** changes are requested by the reviewers, a compromise needs to be found. Reviewers could implement the desired **style** changes, which should be tested if they affect code that is not a **comment**.
 
