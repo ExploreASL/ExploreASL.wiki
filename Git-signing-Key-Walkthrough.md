@@ -6,7 +6,7 @@ Export public key
 `gpg --output public.pgp --armor --export username(at)email`
 
 
-3. Step: Add the public key (PGP) to your GitHub account (check in step 2 above how to export the full public key)
+3. Step: Add the public key (PGP) to your GitHub account (check in step 2 above how to export the full public key), and verify the email address associated with the key in Settings\Emails
 [adding-a-new-gpg-key-to-your-github-account](https://help.github.com/en/enterprise/2.13/user/articles/adding-a-new-gpg-key-to-your-github-account)
 4. Step: Automate that this key is loaded in Git and Linux (then restart terminal):
 [telling-git-about-your-signing-key](https://help.github.com/en/enterprise/2.13/user/articles/telling-git-about-your-signing-key)
