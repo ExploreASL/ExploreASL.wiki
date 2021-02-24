@@ -21,11 +21,12 @@
 
 **Advanced**
 
+* [Issues, Pull Requests & Reviews](https://github.com/ExploreASL/ExploreASL/wiki/Issues,-Pull-Requests-&-Reviews)
 * [Sign existing Commits](https://github.com/ExploreASL/ExploreASL/wiki/To-sign-existing-Commits)
 * [Change commit message](https://github.com/ExploreASL/ExploreASL/wiki/Change-commit-message)
 * [Fix a corrupted or wrongly based Branch (cherry-picking)](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases)
 * [Cherry-Pick and Squash-Merge Examples)](https://github.com/ExploreASL/ExploreASL/wiki/Advanced-Cherry-Pick-and-Squash-Merge-Examples)
-* [Issues, Pull Requests & Reviews](https://github.com/ExploreASL/ExploreASL/wiki/Issues,-Pull-Requests-&-Reviews)
+
 
 
 
