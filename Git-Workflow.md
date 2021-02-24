@@ -3,19 +3,19 @@ The ExploreASL Git workflow is inspired by the excellent resources at the bottom
 
 ## Permanent branches
 * **main** contains tested tagged releases (i.e. ExploreASL versions), as squashed merge commits (from **hotfix** or **release**). The commit title is v\<releasenumber\>
-* **develop** contains the complete history of newly developed features/bugs/etc, as series of "chains/series" of commits from individual branches. Commit titles start with _#\<issuenumber\>_.
+* **develop** contains the complete history of newly developed features/bugs/etc, as series of "chains/series" of commits from individual branches. Commit titles start with `#<issuenumber>`.
 
 ## Temporary branches
-* **feature-#\<issuenumber\>** or **bug-#\<issuenumber\>** or **documentation-#\<issuenumber\>** are branched from **develop** for a single issue and contain a series of commits that address the issue at hand. Commit titles start with _#\<issuenumber\>_.
-* **release-#\<releasenumber\>** is branched from **develop** and contains additional commits that fix issues/bugs that appeared while testing the release. After testing, this branch is squashed merged into **main** and rebased merged into **develop**. The commits titles start with _release-#\<releasenumber\>_.
-* **hotfix-#\<releasenumber\>** is branched from **main** and contains a series of commits that fix a single issue/bug that urgently needs to be addressed into a new ExploreASL version. After testing, this branch is squashed merged back into **main**, and cherry-picked into **develop** (since **main** & **develop** have dissimilar history/base). The commit titles start with _hotfix-#\<releasenumber\>_.
+* **feature-#\<issuenumber\>** or **bug-#\<issuenumber\>** or **documentation-#\<issuenumber\>** are branched from **develop** for a single issue and contain a series of commits that address the issue at hand. Commit titles start with `#<issuenumber>`.
+* **release-#\<releasenumber\>** is branched from **develop** and contains additional commits that fix issues/bugs that appeared while testing the release. After testing, this branch is squashed merged into **main** and rebased merged into **develop**. The commits titles start with `release-#<releasenumber>`.
+* **hotfix-#\<releasenumber\>** is branched from **main** and contains a series of commits that fix a single issue/bug that urgently needs to be addressed into a new ExploreASL version. After testing, this branch is squashed merged back into **main**, and cherry-picked into **develop** (since **main** & **develop** have dissimilar history/base). The commit titles start with `hotfix-#<releasenumber>`.
 
 ## Branches that commit directly to develop
 Several minor improvements can be directly committed to the develop branch, without branching off or reviewing them
 by others:
 
-* CustomScripts (e.g. #8)
-* Internal documentation, such as headers or comments (e.g. #7)
+* CustomScripts (e.g. `#8`)
+* Internal documentation, such as headers or comments (e.g. `#7`)
 
 ## Additional resources
 * [GitHub workflow](https://www.toptal.com/git/git-workflows-for-pros-a-good-git-guide)
