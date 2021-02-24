@@ -13,17 +13,17 @@
 * [Drafting a new Release](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release)
 * [Useful Commands and Tips](https://github.com/ExploreASL/ExploreASL/wiki/Useful-Commands-and-Tips)
 * [Git signing Key Walkthrough](https://github.com/ExploreASL/ExploreASL/wiki/Git-signing-Key-Walkthrough)
-* [Sign existing Commits](https://github.com/ExploreASL/ExploreASL/wiki/To-sign-existing-Commits)
-* [Change commit message](https://github.com/ExploreASL/ExploreASL/wiki/Change-commit-message)
-* [Fix a corrupted or wrongly based Branch (cherry-picking)](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases)
 
 **Test Strategy**
 
 * [General Information](https://github.com/ExploreASL/ExploreASL/wiki/Test-Strategy)
 * [How to create a Unit Test](https://github.com/ExploreASL/ExploreASL/wiki/How-to-create-a-Unit-Test)
 
-**Other**
+**Advanced**
 
+* [Sign existing Commits](https://github.com/ExploreASL/ExploreASL/wiki/To-sign-existing-Commits)
+* [Change commit message](https://github.com/ExploreASL/ExploreASL/wiki/Change-commit-message)
+* [Fix a corrupted or wrongly based Branch (cherry-picking)](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases)
 * [Issues, Pull Requests & Reviews](https://github.com/ExploreASL/ExploreASL/wiki/Issues,-Pull-Requests-&-Reviews)
 
 
