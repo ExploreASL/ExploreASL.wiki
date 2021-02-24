@@ -26,7 +26,7 @@ testFile = fullfile(TestRepository,'UnitTesting','testFile.txt');
 outputTest = xASL_io_TestMe(testFile);
 ```
 
-Great! Now we have to check if the test was successful. This could look like this:
+**Great!** Now we have to check if the test was successful. This could look like this:
 
 ```
 % Define one or multiple test conditions here
@@ -36,7 +36,7 @@ if outputTest=='failed'
 end
 ```
 
-That's it! You can add additional tests or test conditions. To run this unit test from the main script, just add a line to `xASL_ut_UnitTesting`. This would look like this:
+**That's it!** You can add additional tests or test conditions. To run this unit test from the main script, just add a line to `xASL_ut_UnitTesting`. This would look like this:
 
 ```
 % Unit test: xASL_io_TestMe
