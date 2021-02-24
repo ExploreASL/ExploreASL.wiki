@@ -1,0 +1,30 @@
+You have pushed a commit to remote and you want to change the message.
+Note that this will change history - you have to inform all people working in the branch beforehand!
+
+### Run an iterative rebasing of the commits
+Either specify the last **N** commits or 
+
+`rebase -S -i HEAD~N`
+
+or a commit range
+
+`rebase -S -i commitID^..HEAD`
+
+### Modify the commit history
+The interactive rebase command will automatically open an editor with a list of commits.
+
+You need to change the word **pick** to **reword** for all those commits where you want to change the message (in vi: press _i_ and type).
+
+Save and quit the log (in vi: CTRL-C an type _:wq_).
+
+### Modify each commit message
+An editor will open automatically for each message to modify. Edit the commit message on the top. Note that it shouldn't start with _#_ as this is here supposed to be a comment.
+Instead of _#123 Fix_ write for example _Issue #123 Fix_
+
+Save and close the editor after each commit.
+
+### Push the changes
+You can upload the changes to remote by 
+`git push -f`
+
+Note that this will change the history and commit IDs. So anybody working in this branch will have to reload it locally (ideally delete first) - simple pull will end up with having both the old and new commits and unnecessary duplicity.
