@@ -27,3 +27,19 @@ You can upload the changes to remote by
 `git push -f`
 
 Note that this will change the history and commit IDs. So anybody working in this branch will have to reload it locally (ideally delete first) - simple pull will end up with having both the old and new commits and unnecessary duplicity.
+
+----
+
+### Change the commit message of a merge
+
+Can be useful after resolving a conflict, [source](https://stackoverflow.com/questions/7279196/git-how-to-edit-reword-a-merge-commits-message/9987806)
+
+```
+git checkout <sha of merge>
+git commit --amend # edit message
+git rebase HEAD previous_branch
+```
+
+(In the vim text editor: press i to insert, change the first line (commit message), press escape, type in :wq and press enter)
+
+(detailed explanation to be done...)
