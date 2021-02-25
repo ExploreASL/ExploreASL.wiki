@@ -21,3 +21,19 @@ Export public key
    `export GPG_TTY=$(tty);`
 
 5. Step: When committing, add `-S` for signing: [signing-commits](https://help.github.com/en/github/authenticating-to-github/signing-commits)
+
+----
+
+### Tips for Windows Users
+
+Some windows users had the problem that the error `git commit signing failed: secret key not available` occured.
+
+[This](https://stackoverflow.com/questions/36810467/git-commit-signing-failed-secret-key-not-available) helped to fix the problem:
+
+```
+git config --global user.signingkey YOUR_SECRET_KEY
+git config --global commit.gpgsign true
+git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
+```
+
+
