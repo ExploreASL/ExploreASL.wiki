@@ -38,7 +38,7 @@ If there are none, generate a new key using:
 gpg --full-generate-key
 ```
 
-Use the default options (key does not expire, key size of 4096). Select a passphrase and write it down.
+Use the default options (default encryption, key does not expire, key size of `4096`). Select a passphrase and write it down somewhere.
 
 Now you should see the key in the list:
 
@@ -56,7 +56,7 @@ Store your key in GitHub (settings, keys etc.):
 
 Copy your GPG key, beginning with `-----BEGIN PGP PUBLIC KEY BLOCK-----` and ending with `-----END PGP PUBLIC KEY BLOCK-----`.
 
-Some windows users had the problem that the error `git commit signing failed: secret key not available` occured.
+Some windows users had the problem that the error `git commit signing failed: secret key not available` occurred.
 
 [This](https://stackoverflow.com/questions/36810467/git-commit-signing-failed-secret-key-not-available) helped to fix the problem:
 
@@ -65,5 +65,7 @@ git config --global user.signingkey YOUR_SECRET_KEY
 git config --global commit.gpgsign true
 git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 ```
+
+On Unix you should basically be able to do almost the same, just without the last line for the `gpg.program`.
 
 
