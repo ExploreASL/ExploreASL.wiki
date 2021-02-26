@@ -26,6 +26,36 @@ Export public key
 
 ### Tips for Windows Users
 
+Check if you already have a GPG key:
+
+```
+gpg --list-secret-keys --keyid-format LONG
+```
+
+If there are none, generate a new key using:
+
+```
+gpg --full-generate-key
+```
+
+Use the default options (key does not expire, key size of 4096). Select a passphrase and write it down.
+
+Now you should see the key in the list:
+
+```
+gpg --list-secret-keys --keyid-format LONG
+```
+
+Export your key id:
+
+```
+gpg --armor --export YOUR_KEY_ID
+```
+
+Store your key in GitHub (settings, keys etc.):
+
+Copy your GPG key, beginning with `-----BEGIN PGP PUBLIC KEY BLOCK-----` and ending with `-----END PGP PUBLIC KEY BLOCK-----`.
+
 Some windows users had the problem that the error `git commit signing failed: secret key not available` occured.
 
 [This](https://stackoverflow.com/questions/36810467/git-commit-signing-failed-secret-key-not-available) helped to fix the problem:
