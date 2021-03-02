@@ -156,5 +156,9 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
 11. Update `develop` branch and make sure local deleted branches have been removed (`git fetch --all -p`)
 
+12. Edit the first comment in the issue and add two headlines (Comment, Release summary) where you can add a text summarizing some interesting comments about the changes. And a very short text summarizing the changes that will be copied to the release list (try to be brief and accurate so that it can be copy-pasted to the release text without too much changes).
+
+13. Make sure that PR and issue is closed and moved to the `Done` bucket in the Project.
+
 ## 6. Cherry-picking from a branch
 Cherry-picking can be used to move single or multiple commits from across branches, without merging the full history. The necessity for this can be tested by being unable to do a rebase. The steps of cherry-picking are the same as what is explained [here](https://github.com/ExploreASL/ExploreASL/wiki/Cherry-picking-for-restoring-branch-bases) to fix a wrongly-based branch.
