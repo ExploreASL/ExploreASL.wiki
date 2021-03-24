@@ -45,10 +45,11 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
    `git log --pretty=format:"%h - %an, %ar : %s"` (remember the VIM exit command `<ESC> :wq`)
 * You can also keep this log open while doing the cherry-picking in another terminal screen.
 
-* If you need to fix any conflicts, you need to add text, but if you add an enter/whitespace, this will
-remove the original commit title to the description. So instead, simply add the word `Cherry-picked` in front, e.g.:
+* If you need to fix any conflicts or use the -e option to change the commit message, it will open an editor with the commit message on the first line. Be careful - lines starting with # are considered as comments and are ignored. So you need to add a character, whitespace, or a word in front, e.g.:
   * original commit: `#20 Switched order quantification & masking`
-  * cherry-picked/conflict-fixed commit: `Cherry-picked #20 Switched order quantification & masking`
+  * cherry-picked/conflict-fixed commit: ` #20 Switched order quantification & masking`
+  * or alternatively: `Cherry-picked #20 Switched order quantification & masking`
+  * check what works on your system and verify in the web-interface that the commit message is correct
 
 * In the VIM conflict fixing window: use i to insert text, :wq to exit and save, or google VIM cheatsheet)
 
