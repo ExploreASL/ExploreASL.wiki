@@ -138,7 +138,7 @@ Let’s say we have a `<featurebranch>` that we want to merge into **develop**.
 
    Then push this to the remote (this helps the detection of merging by github in case of a rebase):
 
-   `git push origin <featurebranch>` (you may need to use `-f`)
+   `git push -f origin <featurebranch>`
 
 6. Then merge the `<featurebranch>` into develop. Use: 
 
