@@ -3,11 +3,11 @@ The solution described here can be used if you accidentally pushed a commit with
 ### Run an iterative rebasing of the commits
 Either specify the last **N** commits or 
 
-`rebase -S -i HEAD~N`
+`git rebase -S -i HEAD~N`
 
 or a commit range
 
-`rebase -S -i commitID^..HEAD`
+`git rebase -S -i commitID^..HEAD`
 
 ### Modify the commit history
 The interactive rebase command will automatically open an editor with a list of commits.
