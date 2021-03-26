@@ -17,3 +17,11 @@ To sign off all commits since a specific one, type in the line below. Insert the
 ### To also set this on the remote:
 
    `git push -f origin <branchname>`
+
+### Alternative option
+
+To sign off the last `n` commits, you can try this option instead:
+
+```
+git rebase -S -i HEAD~n
+```
