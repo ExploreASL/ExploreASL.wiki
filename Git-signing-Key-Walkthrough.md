@@ -14,7 +14,7 @@ Export public key
    Obtain the key ID:
    `gpg --list-secret-keys --keyid-format LONG`
 
-   Note that you may need to add to your `~/.bashrc` something like this:
+   Note that you may need to add to your `~/.bashrc` something like this (you can use vim for this `vi ~/.bashrc`):
 
    `git config --global user.signingkey 62CB89B48D645B0F` (replace by your own key)
 
