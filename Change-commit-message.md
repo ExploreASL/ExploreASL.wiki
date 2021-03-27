@@ -42,4 +42,8 @@ git rebase HEAD previous_branch
 
 (In the vim text editor: press i to insert, change the first line (commit message), press escape, type in :wq and press enter)
 
-(detailed explanation to be done...)
+After the rebase, you will have to do a force push:
+
+```
+git push -f origin your_branch
+```
