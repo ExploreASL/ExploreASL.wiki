@@ -68,4 +68,9 @@ git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 
 On Unix you should basically be able to do almost the same, just without the last line for the `gpg.program`.
 
+### AMC Flux server
+Some Linux servers may have a too old version of Linux installed, as they prioritize older and more tested software versions rather than newer versions with newer, but less-tested, functionality. E.g. this is the case with the AMC Flux server, which runs on Redhat. To fix this issue if you work on the AMC Flux server:
 
+* edit your startup script: `nano ~/.bashrc`
+* add as last line: `source /opt/rh/rh-git29/enable;`
+* then close this script (in `nano` this is `ctrl-O` for saving and `ctrl-X` for exiting)
