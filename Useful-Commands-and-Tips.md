@@ -39,8 +39,10 @@ If you want to do this to adapt the orphaned commit, note that this still doesn'
 * add the following to your user or system profile (e.g. ~/.bashrc):
 
 > parse_git_branch() {
-  git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
-};
+
+>   git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+
+> }
 
 > export PS1="\u@\h \W\[\033[32m\]\$(parse_git_branch)\[\033[00m\] $ "
 
