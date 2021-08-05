@@ -1,12 +1,12 @@
 Here, we present an example on how to work with a feature branch, that is created from a develop branch and then merged back into it. However, similar principles can be used for hotfix and release branches.
 
 Several steps are presented here:
-1. Creating a new branch
-2. Working in an existing branch
-3. Final testing of a branch
-4. Creating a pull request for merging back
-5. Merging branches
-6. Cherry-picking from a branch
+1. [Creating a new branch](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#1-creating-a-new-branch)
+2. [Working in an existing branch](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#2-working-in-an-existing-branch)
+3. [Final testing of a branch](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#3-final-testing-of-a-branch)
+4. [Creating a pull request for merging back](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#4-creating-a-pull-request-for-merging-back)
+5. [Merging branches](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#5-merging-branches)
+6. [Cherry-picking from a branch](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches#6-cherry-picking-from-a-branch)
 
 ## 1. Creating a new branch
 
