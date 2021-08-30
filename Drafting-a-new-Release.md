@@ -4,7 +4,11 @@
 
    `git branch <releasebranch>` (e.g. **release-1.2.0**)
 
+   `git checkout <releasebranch>`
+
    `git push origin <releasebranch>`
+
+   `git branch -u origin/<releasebranch>`
 
 2. Test this new release for MacOS, Linux, Windows, and test compilation/deployed.
 
