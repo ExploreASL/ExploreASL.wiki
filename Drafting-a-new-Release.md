@@ -26,9 +26,7 @@
 
    `git checkout main`
 
-   `git merge -S <releasebranch>`
-
-   `git commit -S -m ‘v<versionnumber>’`
+   `git merge -S <releasebranch> -m ‘v<versionnumber>’`
 
    `git push`
 
