@@ -45,15 +45,15 @@
 8. Rebase & merge any changes to the **release** into the **develop** branch.
 If this can be merged automatically, you do:
 
-   `git checkout <releasebranch>`
+   `git checkout main`
 
-   `git rebase -S develop`
+   `git pull`
 
    `git checkout develop`
 
-   `git merge -S <releasebranch> -m 'Merge release-#1.2.1 to develop'`
+   `git rebase -S main develop`
 
-   `git push origin <develop>`
+   `git push`
 
 Delete the <releasebranch> both in the GUI and locally: `git branch -D <releasebranch>`
 
