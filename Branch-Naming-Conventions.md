@@ -1,3 +1,5 @@
+# 📖 Branch Naming Conventions
+
 Here, we describe details and naming conventions to the workflow that was briefly described in the previous section.
 
 ## origin/main
