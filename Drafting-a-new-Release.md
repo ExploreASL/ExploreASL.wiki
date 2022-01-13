@@ -1,3 +1,5 @@
+# 📝 Drafting a Release
+
 1. Checkout the development branch into a release branch:
 
    `git checkout develop`
