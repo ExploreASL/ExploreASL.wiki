@@ -14,7 +14,7 @@ To tell the command-line interface (CLI) your Git credentials, simply run the fo
 
 `git config --global user.email ‘henkjanmutsaerts@gmail.com’`
 
-(where you replace my details with yours). Note that you can omit `--global` if you want these changes to take effect only for a single repository. This will add the details to ~/.gitconfig, which will be read after you restart your terminal.
+(where you replace my details with yours). Note that you can omit `--global` if you want these changes to take effect only for a single repository. This will add the details to `~/.gitconfig`, which will be read after you restart your terminal.
 
 
 ### Personal Access Token for 2FA
