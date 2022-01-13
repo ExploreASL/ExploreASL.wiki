@@ -1,4 +1,4 @@
-**ExploreASL** :copyright:
+### ExploreASL :copyright:
 
 * 📁 [General Information](https://github.com/ExploreASL/ExploreASL/wiki)
 
