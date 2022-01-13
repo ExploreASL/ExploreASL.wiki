@@ -25,6 +25,6 @@ When you set this up, you cannot push from your terminal to remote/origin anymor
 2. Tell your command-line git to use a token, by following this [MANUAL](https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f).
 For Linux you can skip this manual and use the following command, which will tell GitHub that the next time by e.g. `git push` to ask for your token key, which will then be stored automatically:
 
-`git config --global credential.helper store` (note again that you can omit --global if you want this for a single repository only).
+`git config --global credential.helper store` (note again that you can omit `--global` if you want this for a single repository only).
 
 Now try a `git push` and copy paste your token key when you are asked for the password. This will then be stored and the next time you push you do not need to type this again.
