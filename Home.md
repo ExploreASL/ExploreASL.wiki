@@ -1,4 +1,4 @@
-# 📁 General
+# 📁 General Information
 
 **ExploreASL** is a pipeline and toolbox for image processing and statistics of arterial spin labeling perfusion **MR** images. It is designed as a **multi-OS**, open source, collaborative framework that facilitates cross-pollination between image processing method developers and clinical investigators.
 
