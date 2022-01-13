@@ -22,7 +22,7 @@ For online access to www.github.com (and ExploreASL), it is best to use 2 factor
 When you set this up, you cannot push from your terminal to remote/origin anymore with a password only, and you need to set up a Personal Access Token instead. Follow these steps:
 
 1. Create a personal token on www.github.com as explained [HERE](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token). Keep the created token in your screen, as you need to copy it in the next step (it will only be shown once for security reasons).
-2. Tell your command-line git to use a token, by following this [MANUAL](https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f).
+2. Tell your command-line git to use a token, by following [this manual](https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f).
 For Linux you can skip this manual and use the following command, which will tell GitHub that the next time by e.g. `git push` to ask for your token key, which will then be stored automatically:
 
 `git config --global credential.helper store` (note again that you can omit `--global` if you want this for a single repository only).
