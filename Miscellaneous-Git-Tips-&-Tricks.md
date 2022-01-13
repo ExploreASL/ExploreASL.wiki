@@ -12,4 +12,6 @@ For example, suppose you want to search for the string "font-size: 52 px;" in yo
 ### Pruning
 `git gc --prune=now --aggressive`
 
-### [Interactive rebasing](https://opensource.com/article/20/4/git-rebase-i)
+### Interactive rebasing
+
+A nice tutorial about interactive rebasing can be found [on this website](https://opensource.com/article/20/4/git-rebase-i).
