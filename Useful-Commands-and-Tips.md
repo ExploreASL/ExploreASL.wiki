@@ -2,17 +2,19 @@
 * Good practice: write the verb in present tense, e.g. fix instead of fixes or fixed in the comments and commit descriptions.
 * You can add both a short commit title and a long commit description, of the steps you did. This allows you to create a list in the commit description, avoiding e.g. many separate commits for several unrelated changes in a single function. When creating a PR, this will automatically copy this commit description into the PR description. The commit title and description are added by adding a message (`-m ‘’`) twice. Though you may need double quotes “”. E.g.:
 
-   `git commit -S -m 'Fixes #116' -m`
+```
+   git commit -S -m 'Fixes #116' -m
 
-   _"* Edit header of saved .tsv-file\n*_
+   "* Edit header of saved .tsv-file\n*
 
-   _Cosmetic changes\nUnzip before SPM\n*_
+   Cosmetic changes\nUnzip before SPM\n*
 
-   _Clear variables before loading .mat\n*_
+   Clear variables before loading .mat\n*
 
-   _Replace spaces in headers with underscores (which happened automatically apparently upon saving)\n*_
+   Replace spaces in headers with underscores (which happened automatically apparently upon saving)\n*
 
-   _Remove SPM cellstring warning"_
+   Remove SPM cellstring warning"
+```
 
 * `git fetch -p` prune deleted branches from the repo
 * `git branch -a` show all branches from the local repo
