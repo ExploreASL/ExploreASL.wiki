@@ -16,8 +16,8 @@
 
 **Test Strategy**
 
-* [General Information](https://github.com/ExploreASL/ExploreASL/wiki/Test-Strategy)
-* [How to create a Unit Test](https://github.com/ExploreASL/ExploreASL/wiki/How-to-create-a-Unit-Test)
+*  ❗ [General Information](https://github.com/ExploreASL/ExploreASL/wiki/Test-Strategy)
+*  📑 [How to create a Unit Test](https://github.com/ExploreASL/ExploreASL/wiki/How-to-create-a-Unit-Test)
 
 **Advanced**
 
