@@ -1,4 +1,6 @@
-### Obtain a Git-repository copy of ExploreASL ☁️ 
+# 🚧 Setting up Git
+
+## Obtain a Git-repository copy of ExploreASL ☁️ 
 
 This is called _cloning_ a repository in Git jargon (take some time to familiarize yourself with this jargon, it may seem daunting in the beginning but you will have a steep learning curve).
 Run the following in a subfolder of your choice (the cloning procedure will add a new `./ExploreASL` folder):
@@ -6,7 +8,7 @@ Run the following in a subfolder of your choice (the cloning procedure will add 
 `git clone https:/github.com/ExploreASL/ExploreASL.git`
 
 
-### Tell CLI your Git credentials 🔑 
+## Tell CLI your Git credentials 🔑 
 
 First, make sure you have Git credentials, by e.g. signing up with Github.
 To tell the command-line interface (CLI) your Git credentials, simply run the following:
@@ -18,7 +20,7 @@ To tell the command-line interface (CLI) your Git credentials, simply run the fo
 (where you replace my details with yours). Note that you can omit `--global` if you want these changes to take effect only for a single repository. This will add the details to `~/.gitconfig`, which will be read after you restart your terminal.
 
 
-### Personal Access Token for 2FA ⚠️ 
+## Personal Access Token for 2FA ⚠️ 
 For online access to www.github.com (and ExploreASL), it is best to use 2 factor authentication (2FA) for security reasons.
 When you set this up, you cannot push from your terminal to remote/origin anymore with a password only, and you need to set up a Personal Access Token instead. Follow these steps:
 
