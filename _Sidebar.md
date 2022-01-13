@@ -24,7 +24,7 @@
 * 📓 [Issues, Pull Requests & Reviews](https://github.com/ExploreASL/ExploreASL/wiki/Issues,-Pull-Requests-&-Reviews)
 * 🖊️ [Sign existing Commits](https://github.com/ExploreASL/ExploreASL/wiki/To-sign-existing-Commits)
 * 📝 [Change commit message](https://github.com/ExploreASL/ExploreASL/wiki/Change-commit-message)
-* 📗 [Corrupted branches & cherry-picking](https://github.com/ExploreASL/ExploreASL/wiki/Corrupted-branches-&-cherry-picking)
+* 📗 [Corrupt branches & cherry-picking](https://github.com/ExploreASL/ExploreASL/wiki/Corrupted-branches-&-cherry-picking)
 * 📘 [Merge & cherry-pick examples](https://github.com/ExploreASL/ExploreASL/wiki/Merge-&-cherry-pick-examples)
 
 
