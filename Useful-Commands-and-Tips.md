@@ -38,7 +38,7 @@
 If you want to do this to adapt the orphaned commit, note that this still doesn't (easily) allow changing the commit, all readily available tools for reverting or changing a commit, will just create a new commit and replace the old commit with the new one on the new branch, effectively re-orphaning the commit that we wanted to change in the first place.
 
 ### To show the current Git branch in prompt
-* add the following to your user or system profile (e.g. ~/.bashrc):
+* add the following to your user or system profile (e.g. `~/.bashrc`):
 
 ```
 parse_git_branch() {
