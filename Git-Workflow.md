@@ -1,4 +1,5 @@
-## Summary of Git workflow
+## 🗺️ Overview of the Git workflow
+
 The ExploreASL Git workflow is inspired by the excellent resources at the bottom of this page. In summary, the **main** branch contains only stable tagged releases, and important bugs are fixed directly with hotfixes, and we will release a new version after each fix. The main development happens in the **develop** branch. The code within the **develop** branch is always in a work in progress state and not extensively tested, but contains the latest features. For each new significant feature/bug/development, we create an issue and branch **develop** to a feature branch with the name of this issue. Once a feature is finished and minimally tested, it is merged with a **develop** branch. Upon completing several features in the **develop** branch, a **release** branch is created. This serves to close new development, do extensive testing and bug fixing. Afterwards, the release branch is merged to **main** to create a new **release**. All bug fixes in the **release** branch are of course merged also back to the **develop** branch, that serves for continuous development of new features also during the release testing. An overview of branches is listed below.
 
 ## Permanent branches
