@@ -1,4 +1,4 @@
-# ⭐ Git Tips-&-Tricks
+# ⭐ Git Tips & Tricks
 
 ## Search in Git like a pro
 You can search in Git like a pro with one simple command. Better still, you can search in Git even if you aren't sure which commit—or even branch—you made your changes.
