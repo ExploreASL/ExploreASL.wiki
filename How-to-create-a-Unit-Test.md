@@ -1,7 +1,7 @@
 
 ### Folder structure
 
-The folder `ExploreASL/Testing/` contains all unit test relevant scripts. The **main script** to execute all unit tests is `xASL_ut_UnitTesting`. To run this script, you need to clone the `ExploreASL/Testing` repository first. If you clone this repository to the same directory as **ExploreASL**, the `xASL_ut_UnitTesting` script should be able to find it. If not, just specify it during the `xASL_ut_UnitTesting` execution.
+The folder `ExploreASL/Testing/` contains all unit test relevant scripts. The **main script** to execute all unit tests is `xASL_test_UnitTesting`. To run this script, you need to clone the `ExploreASL/Testing` repository first. If you clone this repository to the same directory as **ExploreASL**, the `xASL_test_UnitTesting` script should be able to find it. If not, just specify it during the `xASL_test_UnitTesting` execution.
 
 ### Writing your own unit test
 
