@@ -16,7 +16,7 @@ Note that the commits in both hotfix and release branches always need to be merg
 
 This branch is used for continuous development and integration. Contains the latest work, it should work without major bugs, but does not have to be stable or extensively tested.
 
-Receives merges/pull requests from ```feature-#<issue><name>``` & origin/main (should not be a squash-merge, to keep the feature commit history intact).
+Receives merges/pull requests from `feature-#<issue>_<name>` & origin/main (should not be a squash-merge, to keep the feature commit history intact).
 
 ## origin/release
 
