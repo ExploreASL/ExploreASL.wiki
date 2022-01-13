@@ -1,3 +1,5 @@
+# 🔑 Git signing Key Walkthrough
+
 1. Step: Read what this means: [managing-commit-signature-verification](https://help.github.com/en/github/authenticating-to-github/managing-commit-signature-verification)
 2. Step: Generate the GPG key with GPGnu software (note that on a Linux distribution this may already be installed): [generating-a-new-gpg-key](https://help.github.com/en/enterprise/2.13/user/articles/generating-a-new-gpg-key).
 Note that this may not be exactly following the commands displayed on this page, depending on your installed GPG version, e.g. with Linux.
