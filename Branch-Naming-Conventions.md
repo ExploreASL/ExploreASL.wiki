@@ -26,7 +26,7 @@ It is branched from origin/develop and receives merges/pull requests from origin
 
 The release branch is only used for bugfixing and never for new features. The commits to the release branch can be continuously merged also back to the development branch. The release branch should not be further branched.
 
-## origin/hotfix-`#<issue><name>`
+## origin/hotfix-`#<issue>_<name>`
 
 This branch contains something that needs quick fixing inside the main, eventually causing the release version to increase in the minorest version indicator. Needs to be fully tested, same as the release branch. Should not be further branched.
 
