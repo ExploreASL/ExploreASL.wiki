@@ -12,7 +12,7 @@
 * [Working with Branches](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches)
 * [Drafting a new Release](https://github.com/ExploreASL/ExploreASL/wiki/Drafting-a-new-Release)
 * [Useful Commands and Tips](https://github.com/ExploreASL/ExploreASL/wiki/Useful-Commands-and-Tips)
-* [Git signing Key Walkthrough](https://github.com/ExploreASL/ExploreASL/wiki/Git-signing-Key-Walkthrough)
+* [Git Key Walkthrough](https://github.com/ExploreASL/ExploreASL/wiki/Git-signing-Key-Walkthrough) 🔑 
 
 **Test Strategy**
 
