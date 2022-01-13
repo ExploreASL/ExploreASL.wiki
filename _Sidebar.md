@@ -1,6 +1,6 @@
 **ExploreASL** :copyright:
 
-* [General Information](https://github.com/ExploreASL/ExploreASL/wiki)
+* 📁 [General Information](https://github.com/ExploreASL/ExploreASL/wiki)
 
 **Git Workflow Guide**
 
