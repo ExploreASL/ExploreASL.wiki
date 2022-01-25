@@ -58,6 +58,8 @@ After uploading the zipped ExploreASL as `latest` to our google drive, we need t
 - It doesn't hurt to update the version of ExploreASL which is used in the command line, too, which is this line `CMD ["xasl:1.x.x"]`. 
 - For debugging purposes I also like to update the `echo` command in the `Deploy/docker/xasl_base/run.sh` file, which is this line `echo "Open ExploreASL v1.x.x Docker"`. 
 - The most important line is the one where ExploreASL is called. It should look like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES $PROCESSMODULES` and should change to something like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES 0 $PROCESSMODULES` in version `2.0.0`.
+- The GitHub actions to build the docker image can be found here `Deploy/.github/workflows/`. Since we moved to dockerhub the other version which is pushed to GitHub got outdated.
+- If you don't change the Ubuntu or Matlab version, then you only need to update/run `dockerhub-xasl-base.yml`. 
 
 
 
