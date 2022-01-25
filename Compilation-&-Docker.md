@@ -14,5 +14,7 @@ For each release we upload the zipped and compiled linux version of ExploreASL t
 
 ## Docker ExploreASL
 
+After uploading the zipped ExploreASL as `latest` to our google drive, we need to follow the deploy build process. There is additional information in the Deploy Repository README file, which is private. 
+
 
 
