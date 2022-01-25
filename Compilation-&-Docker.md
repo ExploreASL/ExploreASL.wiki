@@ -52,7 +52,12 @@ mcc('-m', '-C', '-v',... % '-R -nodisplay -R -softwareopengl',...
 
 After uploading the zipped ExploreASL as `latest` to our google drive, we need to follow the deploy build process. There is additional information in the Deploy Repository README file, which is private. 
 
-Make sure that the uploaded `latest` version has the same google drive file ID as the docker file. The file ID can be found in this docker file written for dockerhub `Deploy/docker/xasl_base/Dockerhubfile`. In a future version we could use variables in the docker build process to simplify the code for file ID changes, but there were some troubles while trying to do this in the past. It doesn't hurt to update the version of ExploreASL which is used in the command line, too, which is this line `CMD ["xasl:1.x.x"]`. For debugging purposes I also like to update the `echo` command in the `Deploy/docker/xasl_base/run.sh` file, which is this line `echo "Open ExploreASL v1.x.x Docker"`. The most important line is the one where ExploreASL is called. It should look like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES $PROCESSMODULES` and should change to something like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES 0 $PROCESSMODULES` in version `2.0.0`.
+- Make sure that the uploaded `latest` version has the same google drive file ID as the docker file. 
+- The file ID can be found in this docker file written for dockerhub `Deploy/docker/xasl_base/Dockerhubfile`. 
+- In a future version we could use variables in the docker build process to simplify the code for file ID changes, but there were some troubles while trying to do this in the past.
+- It doesn't hurt to update the version of ExploreASL which is used in the command line, too, which is this line `CMD ["xasl:1.x.x"]`. 
+- For debugging purposes I also like to update the `echo` command in the `Deploy/docker/xasl_base/run.sh` file, which is this line `echo "Open ExploreASL v1.x.x Docker"`. 
+- The most important line is the one where ExploreASL is called. It should look like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES $PROCESSMODULES` and should change to something like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES 0 $PROCESSMODULES` in version `2.0.0`.
 
 
 
