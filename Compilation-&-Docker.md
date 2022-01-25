@@ -62,6 +62,7 @@ After uploading the zipped ExploreASL as `latest` to our google drive, we need t
 - If you don't change the Ubuntu or Matlab version, then you only need to update/run `dockerhub-xasl-base.yml`. In the last line you define the tag on dockerhub. If you want to push to tag `v1.9.0` e.g., you need to update `tags: exploreasl/xasl:latest,exploreasl/xasl:1.8.0` to `.../xasl:1.9.0`.
 - To run the build process, you go to `Actions` and in the left section you click on `xASL Base (Docker Hub)`. If you have access, you can follow this [link](https://github.com/ExploreASL/Deploy/actions/workflows/dockerhub-xasl-base.yml). 
 - If you did everything that was mentioned before, you click on `Run workflow`. You can check out the build process in the interactive viewer. In the past google sometimes declined the process, but after a simple restart it worked again. Moving to a private server would be a better solution, I guess. If everything worked, you should be able to find the new docker image [here](https://hub.docker.com/repository/docker/exploreasl/xasl).
+- There is the option to pass the ExploreASL `version` as a variable using the `Run workflow` button instead of the current User input, which does nothing. I just didn't manage to implement it yet.
 
 
 
