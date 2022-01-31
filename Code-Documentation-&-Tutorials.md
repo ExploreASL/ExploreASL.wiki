@@ -1,1 +1,9 @@
 # ℹ️ Code Documentation & Tutorials
+
+If you want to update the ExploreASL [documentation](https://exploreasl.github.io/Documentation/) you should have access to the documentation [repository](https://github.com/ExploreASL/Documentation). You'll need to have both Matlab and Python installed on your local machine.
+
+Get the up-to-date ExploreASL [release](https://github.com/ExploreASL/ExploreASL/releases) or alternatively the ExploreASL version of the documentation you want to update. Clone the ExploreASL documentation repository into the same directory where your ExploreASL installation is. Make sure to have not only the master but also the up-to-date gh-pages branch in your local repository. Create a virtual environment for your local python installation and install both [mkdocs](https://www.mkdocs.org/) and [mike](https://github.com/jimporter/mike).
+
+You can modify tutorials within this [directory](https://github.com/ExploreASL/Documentation/tree/master/templates). After everything is done, you just need to run `xASL_adm_DocInitialize` once. It copies the tutorials and also searches for all code comments in Matlab file headers.
+
+Make sure that your local `gh-pages` branch is up-to-date and that you don't overwrite previous versions of the **ExploreASL** documentation. Reverting the following step is not possible. Update `gh-pages` using `mike deploy --push --update-aliases 1.x.x latest`. Update `default` using `mike set-default --push latest`. **No** need to run `mkdocs build` or other commands. Testing can be done using `mike serve`.
