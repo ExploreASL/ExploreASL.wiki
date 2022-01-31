@@ -1,4 +1,4 @@
-### Advanced Cherry-Pick and Squash Merge Examples
+## 📘 Advanced Cherry-Pick and Squash Merge Examples
 
 #### Example 1: Cherry-Picking from master
 
