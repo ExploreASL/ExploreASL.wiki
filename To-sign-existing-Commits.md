@@ -1,4 +1,4 @@
-### Sign existing commits:
+### 🖊️ Sign existing commits:
 
 Check out the corresponding branch. Be aware that filter-branch is a powerful tool, which can mess up a lot of things.
 
