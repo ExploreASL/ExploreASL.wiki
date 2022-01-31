@@ -27,7 +27,7 @@
 * 📗 [Corrupt branches & cherry-picking](https://github.com/ExploreASL/ExploreASL/wiki/Corrupted-branches-&-cherry-picking)
 * 📘 [Merge & cherry-pick examples](https://github.com/ExploreASL/ExploreASL/wiki/Merge-&-cherry-pick-examples)
 * 🐳 [Compilation & docker](https://github.com/ExploreASL/ExploreASL/wiki/Compilation-&-Docker)
-* 💻 [Code documentation & tutorials](https://github.com/ExploreASL/ExploreASL/wiki/Code-Documentation-&-Tutorials)
+* ℹ️ [Code documentation & tutorials](https://github.com/ExploreASL/ExploreASL/wiki/Code-Documentation-&-Tutorials)
 
 
 
