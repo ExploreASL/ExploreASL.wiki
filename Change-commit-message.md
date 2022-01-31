@@ -1,4 +1,4 @@
-# 📝 Change commit messages
+# 📝 Change commit message
 
 The solution described here can be used if you accidentally pushed a commit with the wrong commit message. This solution changes the message. However, note that this will change history - you have to inform all people working in the respective branch before carrying out the changes suggested below!
 
