@@ -1,4 +1,4 @@
-### To fix a corrupted/wrongly based branch by cherry-picking
+## 📗 To fix a corrupted/wrongly based branch by cherry-picking
 
 Note that if the branch to be fixed is associated with a PR, the PR needs to be closed and recreated after these steps.
 
