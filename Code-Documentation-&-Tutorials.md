@@ -1,18 +1,36 @@
 # ℹ️ Code Documentation & Tutorials
 
-If you want to update the ExploreASL [documentation](https://exploreasl.github.io/Documentation/) you should have access to the documentation [repository](https://github.com/ExploreASL/Documentation). You'll need to have both Matlab and Python installed on your local machine.
+## Installing necessary software
 
-Get the up-to-date ExploreASL [release](https://github.com/ExploreASL/ExploreASL/releases) or alternatively the ExploreASL version of the documentation you want to update. Clone the ExploreASL documentation repository into the same directory where your ExploreASL installation is. Make sure to have not only the master but also the up-to-date gh-pages branch in your local repository. Create a virtual environment for your local python installation and install both [mkdocs](https://www.mkdocs.org/) and [mike](https://github.com/jimporter/mike). Install `mkdocs-material`. Make sure to follow the mike tutorial, especially this part:
+If you want to update the ExploreASL [documentation](https://exploreasl.github.io/Documentation/) you should have access to the documentation [repository](https://github.com/ExploreASL/Documentation). You'll need to have both Matlab and Python installed on your local machine. Create a virtual environment for your local python installation and install both [mkdocs](https://www.mkdocs.org/) and [mike](https://github.com/jimporter/mike). Install `mkdocs-material`. Make sure both user-name and email are set globally for git:
 
 ```
-git config user.name ci-bot
-git config user.email ci-bot@example.com
+git config --global user.name jan-petr
+git config --global user.email j.petr@hzdr.de
 ```
 
-You can modify tutorials within this [directory](https://github.com/ExploreASL/Documentation/tree/master/templates). After everything is done, you just need to run `xASL_adm_DocInitialize` once. It copies the tutorials and also searches for all code comments in Matlab file headers.
+## Structure of the Documentation repository
 
-Make sure that your local `gh-pages` branch is up-to-date and that you don't overwrite previous versions of the **ExploreASL** documentation. Reverting the following step is not possible. Update `gh-pages` using `mike deploy --push --update-aliases 1.x.x latest`. Update `default` using `mike set-default --push latest`. **No** need to run `mkdocs build` or other commands. Testing can be done using `mike serve`.
+The [Documentation repository](https://github.com/ExploreASL/Documentation) of ExploreASL contains two branches **master** and **gh-pages**. The **master** branch contains the source MD-files used to deploy the Documentation and the **gh-pages** contains the actual web pages displayed on the web. Both branches are under version control. The difference is that the **master** branch contains the latest version of the Documentation and to access older versions, you need to go back in history - all release versions corresponding to ExploreASL of the same version number are tagged. There are three directories: **docs** contains the complete Documentation in MD-format (automatically generated with our Matlab script). **site** contains deployed version of Documentation in HTML (automatically generated using **mike**), and **source** contains MD-files that you can manually edit. **gh-pages** branch, while versioned controlled, the most up-to-date version contains Documentations for all ExploreASL version so that users could access any selected Documentation version through web. Each version has its own separate directory (e.g. 1.3.0 or 1.9.0 or latest) and it is up to the developer to make sure that a correct version is deployed to the correct folder.
 
-### How does mike work?
+## How to update the Documentation
+Get the latest ExploreASL [release](https://github.com/ExploreASL/ExploreASL/releases) that you are going to update and clone it to ROOT/ExploreASL. Clone the ExploreASL documentation repository into ROOT/Documentation. Make sure that both branches of the **Documentation** (**master** and **gh-pages** branches) are up-to-date in your local repository.
 
-You basically have a folder in the `gh-pages` branch for every version of the documentation. Running `mike deploy --push --update-aliases 1.x.x latest` does almost everything for you. You'll probably not need any other mike commands at all. The part of `1.x.x` and `latest` just updates the folders `1.x.x` and `latest` in the `gh-pages` branch. Right now `latest` should be the default version, so you don't need to run `mike set-default --push latest`. If you only want to do a pre-release of the documentation for `1.x.x+1` e.g., you can ommit `latest` and just run `mike deploy --push --update-aliases 1.x.x`.
+You can modify tutorials within this [directory](https://github.com/ExploreASL/Documentation/tree/master/source). After everything is done, you just need to run `xASL_adm_DocInitialize.m` once from the ExploreASL package. It copies the tutorials from **source** to **docs** and it also searches for all code comments in Matlab file headers in the ROOT/ExploreASL and copies them to ROOT/Documentation/docs.
+
+Update `gh-pages` branch using 
+```
+mike deploy --push --update-aliases 1.x.x latest
+```
+This command takes the Documentation in **docs**, deploys it to **sites** and it also copies them to the folder **1.x.x** and **latest** of the gh-pages branches and pushes them. Note that it overwrites the previous documentation for the version 1.x.x and also the latest documentation. Also note that **latest** is simply a special directory, so run this command only if you are updating the latest version. If you are updating older version of the Documentation, you just add the version and don't add the **latest**
+```
+mike deploy --push --update-aliases 1.x.x
+```
+
+The **gh-pages** are updated and pushed and the Documentation is readily available. You can then push all the changes in **source**, **docs**, and **site** to the master branch, and tag the version as a release if appropriate. Note that you can also checkout an older version in the master branch. Run mike deploy to update gh-pages of that particular version - in that case, you don't push the master branch edits.
+
+You can set the default by the following command (though it shouldn't be necessary):
+`mike set-default --push latest`. 
+
+**No** need to run `mkdocs build` or other commands. Testing can be done using `mike serve`.
+
