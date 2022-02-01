@@ -2,7 +2,12 @@
 
 If you want to update the ExploreASL [documentation](https://exploreasl.github.io/Documentation/) you should have access to the documentation [repository](https://github.com/ExploreASL/Documentation). You'll need to have both Matlab and Python installed on your local machine.
 
-Get the up-to-date ExploreASL [release](https://github.com/ExploreASL/ExploreASL/releases) or alternatively the ExploreASL version of the documentation you want to update. Clone the ExploreASL documentation repository into the same directory where your ExploreASL installation is. Make sure to have not only the master but also the up-to-date gh-pages branch in your local repository. Create a virtual environment for your local python installation and install both [mkdocs](https://www.mkdocs.org/) and [mike](https://github.com/jimporter/mike). Install `mkdocs-material`.
+Get the up-to-date ExploreASL [release](https://github.com/ExploreASL/ExploreASL/releases) or alternatively the ExploreASL version of the documentation you want to update. Clone the ExploreASL documentation repository into the same directory where your ExploreASL installation is. Make sure to have not only the master but also the up-to-date gh-pages branch in your local repository. Create a virtual environment for your local python installation and install both [mkdocs](https://www.mkdocs.org/) and [mike](https://github.com/jimporter/mike). Install `mkdocs-material`. Make sure to follow the mike tutorial, especially this part:
+
+```
+git config user.name ci-bot
+git config user.email ci-bot@example.com
+```
 
 You can modify tutorials within this [directory](https://github.com/ExploreASL/Documentation/tree/master/templates). After everything is done, you just need to run `xASL_adm_DocInitialize` once. It copies the tutorials and also searches for all code comments in Matlab file headers.
 
