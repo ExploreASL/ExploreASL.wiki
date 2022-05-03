@@ -16,7 +16,7 @@ The [Documentation repository](https://github.com/ExploreASL/Documentation) of E
 ## How to update the Documentation
 Get the latest ExploreASL [release](https://github.com/ExploreASL/ExploreASL/releases) that you are going to update and clone it to ROOT/ExploreASL. Clone the ExploreASL documentation repository into ROOT/Documentation. Make sure that both branches of the **Documentation** (**master** and **gh-pages** branches) are up-to-date in your local repository.
 
-You can modify tutorials within this [directory](https://github.com/ExploreASL/Documentation/tree/master/source). After everything is done, you just need to run `xASL_adm_DocInitialize.m` once from the ExploreASL package. It copies the tutorials from **source** to **docs** and it also searches for all code comments in Matlab file headers in the ROOT/ExploreASL and copies them to ROOT/Documentation/docs.
+You can modify tutorials within this [directory](https://github.com/ExploreASL/Documentation/tree/master/source). After everything is done, you just need to run `xASL_dev_DocInitialize.m` once from the ExploreASL package. It copies the tutorials from **source** to **docs** and it also searches for all code comments in Matlab file headers in the ROOT/ExploreASL and copies them to ROOT/Documentation/docs.
 
 Update `gh-pages` branch using 
 ```
