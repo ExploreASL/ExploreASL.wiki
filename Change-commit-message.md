@@ -20,7 +20,7 @@ Save and quit the log (in vi: CTRL-C an type _:wq_).
 
 ### Modify each commit message
 An editor will open automatically for each message to modify. Edit the commit message on the top. Note that it shouldn't start with _#_ as this is here supposed to be a comment.
-Instead of _#123 Fix_ write for example _Issue #123 Fix_
+Instead of _"#123 Fix"_ write for example _" #123 Fix"_ with an extra space at the beginning - this is the best way how to make this a commit message and not a comment that is ignored, but still do not have any extra text in the commit message.
 
 Save and close the editor after each commit.
 
