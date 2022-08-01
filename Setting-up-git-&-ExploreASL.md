@@ -5,7 +5,7 @@
 This is called _cloning_ a repository in Git jargon (take some time to familiarize yourself with this jargon, it may seem daunting in the beginning but you will have a steep learning curve).
 Run the following in a subfolder of your choice (the cloning procedure will add a new `./ExploreASL` folder):
 
-`git clone https:/github.com/ExploreASL/ExploreASL.git`
+`git clone https://github.com/ExploreASL/ExploreASL.git`
 
 
 ## Tell CLI your Git credentials 🔑 
