@@ -16,7 +16,7 @@ The interactive rebase command will automatically open an editor with a list of 
 
 You need to change the word **pick** to **reword** for all those commits where you want to change the message (in vi: press _i_ and type).
 
-Save and quit the log (in vi: CTRL-C an type _:wq_).
+Save and quit the log (in vi: ESC an type _:wq_).
 
 ### Modify each commit message
 An editor will open automatically for each message to modify. Edit the commit message on the top. Note that it shouldn't start with _#_ as this is here supposed to be a comment.
