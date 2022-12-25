@@ -3,11 +3,11 @@
 The solution described here can be used if you accidentally pushed a commit with the wrong commit message. This solution changes the message. However, note that this will change history - you have to inform all people working in the respective branch before carrying out the changes suggested below!
 
 ### Run an iterative rebasing of the commits
-Either specify the last **N** commits or 
+Either specify the last **N** commits:
 
 `git rebase -S -i HEAD~N`
 
-or a commit range
+or a commit range:
 
 `git rebase -S -i commitID^..HEAD`
 
