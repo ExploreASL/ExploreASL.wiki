@@ -58,5 +58,6 @@ export PS1="\u@\h \W\\[\033[32m\\]\\$(parse_git_branch)\\[\033[00m\\] $ "
 * `return` can sometimes be used, not too much
 * keep code on max 2 pages, otherwise use _subfunctions_
 
-
+### macOS
+When any key code typing hangs, try `gpgconf --kill gpg-agent`
 
