@@ -50,19 +50,4 @@ mcc('-m', '-C', '-v',... % '-R -nodisplay -R -softwareopengl',...
 
 ## Docker ExploreASL
 
-After uploading the zipped ExploreASL as `latest` to our google drive, we need to follow the deploy build process. There is additional information in the Deploy Repository README file, which is private. 
-
-- Make sure that the uploaded `latest` version has the same google drive file ID as the docker file. 
-- The file ID can be found in this docker file written for dockerhub `Deploy/docker/xasl_base/Dockerhubfile`. 
-- In a future version we could use variables in the docker build process to simplify the code for file ID changes, but there were some troubles while trying to do this in the past.
-- It doesn't hurt to update the version of ExploreASL which is used in the command line, too, which is this line `CMD ["xasl:1.x.x"]`. 
-- For debugging purposes I also like to update the `echo` command in the `Deploy/docker/xasl_base/run.sh` file, which is this line `echo "Open ExploreASL v1.x.x Docker"`. 
-- The most important line is the one where ExploreASL is called. It should look like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES $PROCESSMODULES` and should change to something like this `/bin/bash /opt/xasl/xASL_latest/run_xASL_latest.sh /opt/mcr/v97/ $pathDataRoot $IMPORTMODULES 0 $PROCESSMODULES` in version `2.0.0`.
-- The GitHub actions to build the docker image can be found here `Deploy/.github/workflows/`. Since we moved to dockerhub the other version which is pushed to GitHub got outdated.
-- If you don't change the Ubuntu or Matlab version, then you only need to update/run `dockerhub-xasl-base.yml`. In the last line you define the tag on dockerhub. If you want to push to tag `v1.9.0` e.g., you need to update `tags: exploreasl/xasl:latest,exploreasl/xasl:1.8.0` to `.../xasl:1.9.0`.
-- To run the build process, you go to `Actions` and in the left section you click on `xASL Base (Docker Hub)`. If you have access, you can follow this [link](https://github.com/ExploreASL/Deploy/actions/workflows/dockerhub-xasl-base.yml). 
-- If you did everything that was mentioned before, you click on `Run workflow`. You can check out the build process in the interactive viewer. In the past google sometimes declined the process, but after a restart, it worked again. Moving to a private server would be a better solution, I guess. If everything worked, you should be able to find the new docker image [here](https://hub.docker.com/repository/docker/exploreasl/xasl).
-- There is the option to pass the ExploreASL `version` as a variable using the `Run workflow` button instead of the current `User` input, which does nothing. I just didn't manage to implement it yet.
-
-
-
+After uploading the zipped ExploreASL as `latest` to our google drive, we need to follow the deploy build process. There is additional information in the [Deploy Repository](https://github.com/ExploreASL/Deploy) README file, which is private. 
