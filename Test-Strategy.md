@@ -5,5 +5,5 @@
 * Other operating systems (mac & windows) will be supported, but immediate support after a release won't be guaranteed
 * For each release/hotfix we will run:
   - `xASL_test_TestExploreASL.m`
-  - `xASL_test_FullPipelineTest.m`
+  - `xASL_test_Flavors.m`
   - `xASL_test_UnitTesting.m`
