@@ -37,10 +37,13 @@ In case you need to put an old key back, that you still have on an old computer,
 
 The KEY-ID can be found in GitHub where it complains that a commit is unverified.
 
-To back-up your keys:
+To back-up a revoke certificate (macOS):
 
 `cd ~/.gnupg/openpgp-revocs.d` & print the corresponding `.rev` file for obtaining the revoke certificate
 `gpg --armor --export <KEY-ID>` for obtaining the public key
+
+in linux, the revoke certificate is created by:
+`gpg --output revoke.asc --gen-revoke <keyid>`
 
 ----
 
