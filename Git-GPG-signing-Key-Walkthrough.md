@@ -24,6 +24,8 @@ Export public key
 
 5. Step: When committing, add `-S` for signing: [signing-commits](https://help.github.com/en/github/authenticating-to-github/signing-commits)
 
+6. Recommended: Back up your key (see section below)
+
 ----
 
 ### Tip for when changing computers or having lost devices
@@ -34,6 +36,11 @@ In case you need to put an old key back, that you still have on an old computer,
 `gpg --armor --export <KEY-ID>`
 
 The KEY-ID can be found in GitHub where it complains that a commit is unverified.
+
+To back-up your keys:
+
+`cd ~/.gnupg/openpgp-revocs.d` & print the corresponding `.rev` file for obtaining the revoke certificate
+`gpg --armor --export <KEY-ID>` for obtaining the public key
 
 ----
 
