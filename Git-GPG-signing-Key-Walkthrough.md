@@ -26,6 +26,17 @@ Export public key
 
 ----
 
+### Tip for when changing computers or having lost devices
+It is useful to back up your revoke key in a password manager, so in case your device gets stolen, you can revoke your key. However, this doesn’t seem to play well with Github, it will show previously signed comments as “unverified” according to this [LINK](https://github.com/isaacs/github/issues/1099). The solution seems to be to keep using the same “master-GPG key” but with a new “sub-GPG” key.
+
+In case you need to put an old key back, that you still have on an old computer, do the same last steps as written here:
+
+`gpg --armor --export <KEY-ID>`
+
+The KEY-ID can be found in GitHub where it complains that a commit is unverified.
+
+----
+
 ### Tips for Windows Users
 
 Check if you already have a GPG key:
