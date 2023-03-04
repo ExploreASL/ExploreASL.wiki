@@ -13,7 +13,7 @@
 *  💡 [Useful Commands and Tips](https://github.com/ExploreASL/ExploreASL/wiki/Useful-Commands-and-Tips)
 
 ** Setting up Git with ExploreASL
-*  🚧 [Setting up Git](https://github.com/ExploreASL/ExploreASL/wiki/Setting-up-git-&-ExploreASL)
+*  🚧 [Setting up Git 2FA](https://github.com/ExploreASL/ExploreASL/wiki/Setting-up-git-&-ExploreASL)
 *  🔑 [Git GPG commit Signing Key Walkthrough](https://github.com/ExploreASL/ExploreASL/wiki/Git-signing-Key-Walkthrough)
 
 **Test Strategy**
