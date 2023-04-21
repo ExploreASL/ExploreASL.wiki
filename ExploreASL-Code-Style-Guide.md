@@ -329,4 +329,3 @@ y = x.^2
 Use ```regexp()``` instead of ```contains()``` for backwards compatibility.
 If you have a lot of if statements containing only strings, consider using a JSON look-up table instead of hardcoding all options.
 Instead of ```logical(ones())``` or ```logical(zeros())``` or ```zeros(,’logical’)``` or ```ones(,’logical’)```, use ```true()``` or ```false()```.
-
