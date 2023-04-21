@@ -133,9 +133,9 @@ function output = myfunc(input)
 end
 
 % Bad - inconsistent indentation
-for i = 1:n
+	for i = 1:n
 	% Code block 1
-    	...
+		% Code block 2
 end
 ```
 
