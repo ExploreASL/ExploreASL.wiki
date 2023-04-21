@@ -102,7 +102,7 @@ helper_functions.m
 
 ### Indentation Depth
 
-Use an indentation depth of one tab or four spaces for each level of code block. Code blocks include if/else statements, loops, and function definitions.
+Use an indentation depth of one tab or four spaces for each level of code block. Code blocks include if/else statements, loops, and sub-function definitions. The primary function definition is allowed to start at indentation 0.
 
 ```matlab
 % Good
