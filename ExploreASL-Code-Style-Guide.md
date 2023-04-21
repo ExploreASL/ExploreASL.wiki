@@ -18,7 +18,7 @@ dist_trav
 calc_spd
 ```
 
-Use char arrays instead of strings when possible.
+Use Character Arrays (char) instead of Strings (string) when possible.
 
 ```matlab
 % Good
