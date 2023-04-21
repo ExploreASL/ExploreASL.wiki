@@ -28,6 +28,16 @@ myVar = ‘Hello World’
 myVar = “Hello World” 
 ```
 
+Booleans should be prefixed with the letter b for clarity.
+
+```matlab
+% Good
+bTesting
+bInputHandled
+bIsProcessed
+```
+
+
 Constants should be written in uppercase with underscores separating words.
 
 ```matlab
@@ -36,7 +46,7 @@ SPEED_OF_LIGHT = 299792458; % meters per second
 
 ### Functions
 
-Use snake case for function names. Starting with xASL_<type> refer to (here)[https://github.com/ExploreASL/ExploreASL/blob/main/Functions/README.md] if you want to know what type your function would be.
+Use snake case for function names. Starting with xASL_<type> refer to [here](https://github.com/ExploreASL/ExploreASL/blob/main/Functions/README.md) if you want to know what type your function would be.
 Subfunctions can use sub instead of xASL to show that it’s a local function instead.
 
 ```matlab
@@ -290,6 +300,16 @@ end
 end
 ```
 
+If you do a try - catch, you can add catch ME and fprintf(ME.message) to be able to retrace exactly what went wrong. Also, a catch should always provide a warning. Refer to the [Matlab documentation] (https://nl.mathworks.com/help/matlab/ref/mexception.html) what an error containts. Sometimes you get more information for printing the entire error stack with ``` ME.stack ```.
+
+``` matlab
+try 
+	output = myFun(input);
+catch ME
+	warning(ME.message);
+end
+```
+
 ## Vectorization
 
 Vectorization can often lead to faster and more efficient code. Whenever possible, use MATLAB's vectorized operations instead of for loops.
@@ -302,3 +322,11 @@ end
 
 % Vectorized
 y = x.^2
+
+
+### Backwards compatibility and misc.
+
+Use ```regexp()``` instead of ```contains()``` for backwards compatibility.
+If you have a lot of if statements containing only strings, consider using a JSON look-up table instead of hardcoding all options.
+Instead of ```logical(ones())``` or ```logical(zeros())``` or ```zeros(,’logical’)``` or ```ones(,’logical’)```, use ```true()``` or ```false()```.
+
