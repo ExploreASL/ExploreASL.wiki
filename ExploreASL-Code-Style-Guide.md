@@ -170,27 +170,7 @@ result = a * b + c * d + ...
 % Bad
 result = a * b + c * d + e * f + g * h;
 ```
-
-### Braces
-
-Braces should be on their own line and aligned with the control structure.
-
-```matlab
-% Good
-if x > 0
-	y = sqrt(x);
-else
-	y = -sqrt(abs(x));
-end
-
-% Bad
-if x > 0 {
-	y = sqrt(x);
-} else {
-	y = -sqrt(abs(x));
-}
-```
-
+	
 ### Semi-Colons
 
 Lines should always end with a semi-colon to suppress output. Use a print function if output is required.
