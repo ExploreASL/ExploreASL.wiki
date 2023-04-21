@@ -322,7 +322,7 @@ end
 
 % Vectorized
 y = x.^2
-
+```
 
 ### Backwards compatibility and misc.
 
