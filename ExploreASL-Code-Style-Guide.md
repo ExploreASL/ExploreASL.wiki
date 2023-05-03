@@ -84,7 +84,7 @@ In functions with variable input length make sure to ensure any length of option
 
 ```matlab
 function [output] = myFun(input1, input2, … , inputn)
-if nargin < n && isempty(inputn)
+if nargin < n || isempty(inputn)
 	inputn = standardValue;
 end
 ```
