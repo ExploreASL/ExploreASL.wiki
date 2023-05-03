@@ -37,13 +37,6 @@ bInputHandled
 bIsProcessed
 ```
 
-
-Constants should be written in uppercase with underscores separating words.
-
-```matlab
-SPEED_OF_LIGHT = 299792458; % meters per second
-```
-
 ### Functions
 
 Use snake case for function names. Starting with xASL_<type> refer to [here](https://github.com/ExploreASL/ExploreASL/blob/main/Functions/README.md) if you want to know what type your function would be.
@@ -91,12 +84,7 @@ end
 
 ### File Names
 
-File names should be in lowercase with underscores separating words.
-
-```matlab
-my_script.m
-helper_functions.m
-```
+Matlab file names should be have the same name as the Function.
 
 ## Formatting
 
@@ -228,6 +216,7 @@ function [output1,output2] = myfun(input1,input2)
 ### Inline Comments
 
 Use inline comments sparingly to explain complex code or to provide additional context.
+Don't provide comments for code that is self-explanatory.
 
 ```matlab
 % Bad
