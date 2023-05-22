@@ -86,6 +86,10 @@ end
 
 Matlab file names should be have the same name as the Function.
 
+### Git
+
+See [Branch Naming Conventions](https://github.com/ExploreASL/ExploreASL/wiki/Branch-Naming-Conventions) and [Working With Branches](https://github.com/ExploreASL/ExploreASL/wiki/Working-with-Branches).
+
 ## Formatting
 
 ### Indentation Depth
