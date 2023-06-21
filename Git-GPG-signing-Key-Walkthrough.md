@@ -26,6 +26,10 @@ Export public key
 
 6. Recommended: Back up your key (see section below)
 
+7. Recommended: Turn on automatic signing on your git config:
+
+   `git config --global commit.gpgsign true`
+
 ----
 
 ### Tip for when changing computers or having lost devices
