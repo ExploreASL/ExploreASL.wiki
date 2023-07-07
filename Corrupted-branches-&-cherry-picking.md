@@ -48,8 +48,8 @@ Note that if the branch to be fixed is associated with a PR, the PR needs to be 
 * If you need to fix any conflicts or use the -e option to change the commit message, it will open an editor with the commit message on the first line. Be careful - lines starting with # are considered as comments and are ignored. So you need to add a character, whitespace, or a word in front, e.g.:
   * original commit: `#20 Switched order quantification & masking`
   * cherry-picked/conflict-fixed commit: ` #20 Switched order quantification & masking`
-  * or alternatively: `Cherry-picked #20 Switched order quantification & masking`
-  * check what works on your system and verify in the web-interface that the commit message is correct
+  * Note the there's a blank space at the start of the commit message, because otherwise the entire message might be treated as a comment only. See if this works
+  * or alternatively do this (but only if the method above doesn't work): `Cherry-picked #20 Switched order quantification & masking`
 
 * In the VIM conflict fixing window: use i to insert text, :wq to exit and save, or google VIM cheatsheet)
 
