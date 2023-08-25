@@ -10,7 +10,7 @@ macOS cannot verify that this app is free from malware.
 
 or a similar error for another mex file that is included with ExploreASL.
 
-If you trust the source where you have downloaded ExploreASL, 
+If you trust the source where you have downloaded ExploreASL, such as this repository or our official zenodo release.
 You can resolve these errors for all mex files at once by opening a terminal and typing
 
 ```bash
@@ -19,7 +19,7 @@ sudo xattr -r -d com.apple.quarantine <path to ExploreASL>
 sudo find <path to ExploreASL> -name \*.mexmaci64 -exec spctl --add {} \;
 ```
 
-where `<path to ExploreASL>` is the path to ExploreASL where you have copied Fie. Following `sudo` you will have to give your administrator password.
+where `<path to ExploreASL>` is the path to ExploreASL. Following `sudo` you will have to give your administrator password.
 
 The first command removes all ExploreASL files from [quarantaine](https://derflounder.wordpress.com/2012/11/20/clearing-the-quarantine-extended-attribute-from-downloaded-applications/), the second adds a [Gatekeeper exception](https://osxdaily.com/2015/07/15/add-remove-gatekeeper-app-command-line-mac-os-x/) to all mex files.
 
