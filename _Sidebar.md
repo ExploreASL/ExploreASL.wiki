@@ -30,3 +30,4 @@
 * 📗 [Corrupt branches & cherry-picking](https://github.com/ExploreASL/ExploreASL/wiki/Corrupted-branches-&-cherry-picking)
 * 🐳 [Compilation & docker](https://github.com/ExploreASL/ExploreASL/wiki/Compilation-&-Docker)
 * ℹ️ [Code documentation & tutorials](https://github.com/ExploreASL/ExploreASL/wiki/Code-Documentation-&-Tutorials)
+* 🍎 [macOS issue "developer cannot be verified"](https://github.com/ExploreASL/ExploreASL/wiki/MATLAB-issue-for-macOS,-mexmaci64-cannot-be-opened-because-the-developer-cannot-be-verified)
