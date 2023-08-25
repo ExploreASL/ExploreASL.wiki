@@ -1,5 +1,3 @@
-# MATLAB issue for macOS, mexmaci64 cannot be opened because the developer cannot be verified
-
 When you try to use ExploreASL on macOS Catalina or later, you may get an error like
 
 ```matlab
